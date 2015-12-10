@@ -1,3 +1,6 @@
+# CGOL Basics
+
++ CGOL = Conway's Game Of Life
 + GOL is a cellular automaton
 + GOL requires no player
 + GOL requires input only at the beginning -- an initial configuration.
@@ -24,3 +27,4 @@
 + Rule of Reproduction: dead cell with exactly 3 neighbours becomes alive
 + At every tick, the rules are applied simultaneously
 + This is the game of life
+
